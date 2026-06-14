@@ -1,7 +1,7 @@
 import os
 import webbrowser
 
-# 상세페이지 HTML 코드
+# 상세페이지 HTML 코드 (시작 부분의 """ 확인)
 html_content = """<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -47,14 +47,4 @@ html_content = """<!DOCTYPE html>
             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
 
-        .hook-section {
-            background-color: #1a1a1a;
-            color: white;
-        }
-        .hook-section h1 {
-            font-size: 28px;
-            line-height: 1.4;
-        }
-        .hook-section .sub-text {
-            color: #ffcccc;
-            font-size: 18
+        .hook-section
